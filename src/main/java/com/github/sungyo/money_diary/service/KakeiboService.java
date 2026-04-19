@@ -3,14 +3,13 @@ package com.github.sungyo.money_diary.service;
 import com.github.sungyo.money_diary.entity.Transactions;
 import com.github.sungyo.money_diary.repository.TransactionRepository;
 import com.github.sungyo.money_diary.type.Kakeibo;
-import lombok.AllArgsConstructor;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 
 @Service
-@AllArgsConstructor
-
+@RequiredArgsConstructor
 public class KakeiboService {
     private final TransactionRepository transactionRepository;
 

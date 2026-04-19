@@ -9,7 +9,6 @@ import lombok.Data;
 
 @Entity
 @Data
-
 public class Categories {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
